@@ -1,2 +1,0 @@
-2026-12-23 10:30:21,568 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
-2026-12-23 10:30:22,199 question=Which market has highest CAC? latency=2.33
