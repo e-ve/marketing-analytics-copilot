@@ -13,7 +13,7 @@ client = OpenAI(
 st.title("Marketing Analytics Copilot")
 st.write("Ask questions about campaign data in English")
 
-df = pd.read_csv("sample_data.csv")
+df = pd.read_csv("sample_data_day_3.csv")
 df["cac"] = df["spend"] / df["subscriptions"]
 df["conversion"] = df["subscriptions"] / df["installs"] * 100
 summary = df.groupby("market").agg(
